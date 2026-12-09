@@ -1,4 +1,3 @@
-{% set python_min = "3.10" %}
 {% set name = "qt-async-threads" %}
 {% set version = "0.7.0" %}
 

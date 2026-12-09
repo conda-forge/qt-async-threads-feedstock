@@ -1,19 +1,19 @@
-{% set python_min = '3.10' %}
+{% set python_min = "3.10" %}
 {% set name = "qt-async-threads" %}
-{% set version = "0.6.0" %}
+{% set version = "0.7.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/qt-async-threads-{{ version }}.tar.gz
-  sha256: 921973c8d7f67b1b9891f0114f335adb1bacaf7eb7b4bc1fa54afbbfb7711279
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: c06103c8f3c66f49865401e0b67e3f72b38dff95c7f2d1c940b97ce7ca81ac0d
 
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
-  number: 1
+  number: 0
 
 requirements:
   host:
